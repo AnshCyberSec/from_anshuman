@@ -49,3 +49,38 @@
 .fline{position:absolute;top:30%;left:5%;right:5%;text-align:center;font:400 clamp(34px,8vh,80px)/1.2 Anton,sans-serif;color:#ffe07a;text-shadow:4px 4px 0 #2a0414}
 .again{position:absolute;bottom:100px;left:0;right:0;text-align:center}
 .p5 .cast{bottom:118px;z-index:3}.p5 .who span{font-size:11px}
+
+
+/* ===== Mobile fix (sirf phone screen par) ===== */
+@media (max-width:600px){
+ /* headings aur dialogue box overlap na karein */
+ .board{font-size:clamp(17px,5.2vw,24px);line-height:1.25;top:62px}
+ .p3 .gmsg{top:138px}
+ .p6 .talkbox{top:132px}
+ .choices{top:250px}
+ .p8 .gifts{top:220px}
+ /* page 4: makeup gang */
+ .p5 .next{display:none}
+ .bulbs{top:62px}
+ .p5 .talkbox{top:92px}
+ .p5 .cast{gap:.6vw;padding:0 4px}
+ .p5 .who{width:13vw}
+ .p5 .who span{font-size:8px;padding:2px 2px;white-space:nowrap}
+ .p5 .who:nth-child(even) span{position:relative;top:14px}
+ .p5 .who.talk svg{transform:scale(1.6)}
+ .p5 .who.star svg{transform:scale(2.2)}
+ .p5 .who:first-child svg{transform-origin:left bottom}
+ .p5 .who:last-child svg{transform-origin:right bottom}
+}
+/* chhoti height wale phone */
+@media (max-width:600px) and (max-height:700px){
+ .phone{top:90px;height:340px}
+ .offer{font-size:14px;padding:14px}
+ .giftbox{top:32%}
+}
+@media (max-width:600px){
+ .p8 .gifts{top:175px}
+ .p8 .mini{height:74px;font-size:28px;padding:2px 4px}
+ .p8 .mini.open{font-size:12px;line-height:1.25}
+ .final8{bottom:80px;font-size:15px;line-height:1.3}
+}
