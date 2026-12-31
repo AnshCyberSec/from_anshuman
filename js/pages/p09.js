@@ -1,4 +1,3 @@
-
 /* 09: Real talk. Quiet on purpose. */
 Story.page(9, {
   music: "night",
@@ -103,60 +102,36 @@ Story.page(9, {
     const STANZAS = [
 
       [
-        "Suno Indira... ek baat seriously bolni thi."
+        "Suno Indira... 2 minute serious ho jaata hoon."
       ],
 
       [
-        "Ek aur saal khatam ho gaya...",
-        "Aur honestly, pata hi nahi chala kab itna time nikal gaya."
+        "2026 mein kuch din mast the, kuch bakwaas.",
+        "Dono nikal liye tumne. Not bad."
       ],
 
       [
-        "2026 mein bahut kuch hua hoga.",
-        "Kuch moments aise honge jinhe yaad karke hasi aati hogi...",
-        "Aur kuch aise bhi, jinhe shayad dobara yaad nahi karna chahti hogi."
+        "Tum kisi se compare nahi karti, khud par mehnat karti ho.",
+        "Yahi cheez tumhe sabse alag banati hai. 2027 mein bhi aise hi rehna."
       ],
 
       [
-        "Lekin ek baat yaad rakhna...",
-        "Har din perfect hona zaroori nahi hota.",
-        "Kabhi slow hona, confused hona, ya thak jaana bhi bilkul normal hai."
+        "Koi khaas moment ho ya na ho,",
+        "kabhi bhi zaroorat pade... I will be there."
       ],
 
       [
-        "Aur please, khud ko kabhi kisi aur se compare mat karna.",
-        "Teri journey teri hai.",
-        "Apni speed se chalna, bas rukna mat."
+        "Thoda filmy dialogue ho gaya. 😅",
+        "Khair, tum jaanti ho, main kahin bhi tumhare saath khada rahunga, as a well-wisher."
       ],
 
       [
-        "Kabhi career ka pressure ho, kabhi life ki tension...",
-        "Kabhi bina kisi reason ke mood off ho...",
-        "Toh sab kuch akele handle karne ki zaroorat nahi hai."
+        "Apni thodi si tension mujhe bhi de dena, apna samajh ke.",
+        "Har situation mein saath dunga."
       ],
 
       [
-        "Main tera dost hoon, aur friendship mein itna toh banta hai.",
-        "Kabhi hasi-mazaak, kabhi bakwaas, kabhi serious conversations...",
-        "Aur zaroorat padne par ek doosre ka saath."
-      ],
-
-      [
-        "2027 mein bas itna chahta hoon...",
-        "Tu apne dreams ke aur kareeb pahunche.",
-        "Khud par proud feel kare.",
-        "Aur chhoti-chhoti khushiyon ko enjoy karna kabhi na bhoole."
-      ],
-
-      [
-        "Aur haan...",
-        "Chahe kitne bhi saal badal jaayein,",
-        "Apni dosti ka calendar expire nahi hone denge! ❤️"
-      ],
-
-      [
-        "Keep smiling. Keep growing.",
-        "And always be yourself."
+        "Happy New Year, Indira. ❤️"
       ]
 
     ];

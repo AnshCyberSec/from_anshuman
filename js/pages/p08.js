@@ -5,7 +5,7 @@ s.done();
 const {el}=FX;
 const boom=FX.emitter(s,root);
 
-const head=el(root,'board','INDIRA JI! AAPKA 2027 SPECIAL PACKAGE AA GAYA HAI!');
+const head=el(root,'board','Ye RAHA AAPKA 2027 SPECIAL PACKAGE AA GAYA HAI!');
 
 const big=el(
  root,
