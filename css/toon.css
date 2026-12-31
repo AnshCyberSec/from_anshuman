@@ -1,0 +1,51 @@
+#scene.p3{background:repeating-conic-gradient(#ffcf33 0 10deg,#ffc000 0 20deg)}
+#scene.p4{background:linear-gradient(#bfe9e4 65%,#5f9e99 65%)}
+#scene.p5{background:radial-gradient(circle at 50% 30%,#8a2c55,#250a18 75%);transition:filter .6s}
+#scene.p6{background:repeating-linear-gradient(90deg,#3b2417 0 60px,#432a1c 60px 120px)}
+#scene.p7{background:#05030e}#scene.p8{background:radial-gradient(circle,#31206b,#0c0724)}
+#scene.p5.dim{filter:saturate(.45) brightness(.8)}
+.cast{position:absolute;left:0;right:0;bottom:92px;display:flex;justify-content:center;align-items:flex-end;gap:1.2vw;padding:0 6px}
+.who{width:min(13vw,130px);text-align:center;visibility:hidden;transform-origin:bottom;position:relative}
+.who.in{visibility:visible}.who svg{width:100%;display:block;overflow:visible;transition:transform .35s;transform-origin:bottom}
+.who span{font:700 10px Mono,monospace;background:#0009;border-radius:8px;padding:2px 4px;display:inline-block}
+.p4 .who{width:min(38vw,230px)}.solo .who{width:min(55vw,260px)}
+.who.talk svg,.who.star svg{z-index:2}.p5 .who.talk svg{transform:scale(1.35)}.p5 .who.star svg{transform:scale(1.8);position:relative}
+.who .mouth{transform-box:fill-box;transform-origin:center}.who.talk .mouth{animation:yap .22s infinite alternate}
+@keyframes yap{to{transform:scaleY(4)}}
+.who .eyes{transform-box:fill-box;transform-origin:center;animation:blink 3.4s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.who.sleep .eyes{animation:none;transform:scaleY(.1)}
+.who .tears{opacity:0}.who.cry .tears{opacity:1;animation:drip .7s infinite alternate}@keyframes drip{to{transform:translateY(8px)}}
+.who.flood .tears{transform-box:fill-box;transform-origin:top;animation:none;transform:scale(1.4,2.2);transition:transform 1.5s}
+.talkbox{position:absolute;z-index:6;top:62px;left:50%;translate:-50%;width:min(92vw,620px);background:#fff;color:#1c1016;border:4px solid #1c1016;border-radius:26px;padding:12px 18px;text-align:center;opacity:0;font:700 clamp(17px,2.8vh,26px)/1.35 Baloo,system-ui}
+.talkbox.on{opacity:1}.talkbox b{font-size:13px;color:#b0185a}.talkbox p{margin:2px 0}
+.note,.update,.queue,.phone,.choices,.offer,.liner,.tissue,.board,.title7,.giftbox,.gifts,.final8{position:absolute;z-index:7}
+.note{max-width:46%;background:#fff;color:#111;border:3px solid #111;box-shadow:5px 5px 0 #ff3d7f;padding:10px;font:700 15px Baloo,system-ui}
+.update{top:34%;left:8%;right:8%;max-width:520px;margin:auto;background:#101522;padding:20px;border-radius:14px;text-align:center;font:700 16px Mono,monospace}
+.update i{display:block;height:16px;border:2px solid #fff}.update b{display:block;height:100%;width:0;background:#3be08f}.update strong{font-size:24px}.update.bad{background:#b3131f}
+.phone{inset:20% 0 auto;margin:auto;width:240px;height:380px;background:#111;border:8px solid #333;border-radius:36px;text-align:center;padding-top:60px;font:700 22px Baloo}
+.queue{top:28%;left:50%;translate:-50%;width:min(90vw,420px);font:700 14px Mono,monospace;color:#123}
+.queue div{display:flex;justify-content:space-between;background:#fff;margin:4px;padding:8px 10px;border-radius:8px}.queue em{color:#b26b00}.queue .Approved,.queue .Activated{color:#087a3d}.queue .Cancelled{color:#c11923}
+.choices{top:230px;left:12px;right:12px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.p6 .solo .who{width:min(40vw,200px)}
+.board{top:60px;left:12px;right:12px;text-align:center;font:400 clamp(22px,4vh,40px) Anton,sans-serif;color:#ffe6a1}.p6 .talkbox{top:120px}.p8 .gifts{top:210px}
+.offer{inset:60px 0 84px;margin:auto;width:min(90vw,500px);height:fit-content;max-height:calc(100% - 150px);overflow:auto;background:#fffaf0;color:#2a1a0a;padding:18px;text-align:center;font:700 16px Baloo;box-shadow:0 20px 60px #000a}.offer p{margin:4px}
+.bulbs{position:absolute;top:36px;left:4%;right:4%;display:flex;justify-content:space-between}.bulbs i{width:14px;height:14px;border-radius:50%;background:#fff3c4;box-shadow:0 0 18px 6px #ffd97a99}
+.table{position:absolute;left:0;right:0;bottom:0;height:100px;background:#4a2030;border-top:8px solid #d9ae62}
+.liner{left:5%;right:5%;top:48%;height:8px;background:#000;border-radius:9px;transform-origin:left}
+.tissue{width:90px;height:90px;background:#fff;left:50%;bottom:30%;border-radius:8px 30px}
+.title7{left:0;right:0;bottom:100px;text-align:center;font:400 clamp(22px,4.5vh,44px) Anton,sans-serif;color:#ffe6a1;text-shadow:0 0 20px #ff9d42}
+.giftbox{top:35%;left:50%;margin-left:-100px;width:200px;height:190px;background:#d6245c;border-radius:12px}.giftbox i{position:absolute;left:86px;top:0;width:28px;height:100%;background:#ffd23f}.giftbox b{position:absolute;left:-12px;right:-12px;top:-20px;height:44px;background:#ff3d7f;border-radius:8px}.giftbox span{position:absolute;bottom:-40px;left:0;right:0}
+.gifts{left:50%;translate:-50%;display:grid;grid-template-columns:repeat(3,min(28vw,150px));gap:10px}
+.mini{height:min(14vh,110px);border-radius:16px;background:hsl(var(--h) 70% 45%);font-size:36px}.mini.open{font:700 14px Baloo;background:#fff;color:#241b33}
+.final8{bottom:90px;left:16px;right:16px;text-align:center;font:700 clamp(16px,3vh,26px) Playfair,serif;color:#ffe6a1}
+.p5 .talkbox{top:20%}
+#scene.p3{background:radial-gradient(circle,#ffb62e,#e2571b)}
+.gmsg{position:absolute;top:130px;left:50%;translate:-50%;width:min(92vw,640px);background:#fff;color:#3a1c05;border-radius:24px;padding:16px;text-align:center;font:700 clamp(18px,3vh,28px) Baloo}
+.plate{position:absolute;bottom:100px;left:50%;translate:-50%;width:min(92vw,520px);display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;gap:14px;padding:22px;border-radius:40px;background:#2f7d3a}
+.puri{width:min(24vw,120px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe29a,#d9922b 60%,#9a5a12);position:relative}
+.puri i{position:absolute;inset:24%;border-radius:50%;background:radial-gradient(#8fd14f,#3f6b17)}
+#scene.p10{background:#7a0f3d}
+.rays{position:absolute;inset:-50%;background:repeating-conic-gradient(#ffb30033 0 8deg,transparent 0 16deg);animation:turn 14s linear infinite}@keyframes turn{to{rotate:360deg}}
+.fline{position:absolute;top:30%;left:5%;right:5%;text-align:center;font:400 clamp(34px,8vh,80px)/1.2 Anton,sans-serif;color:#ffe07a;text-shadow:4px 4px 0 #2a0414}
+.again{position:absolute;bottom:100px;left:0;right:0;text-align:center}
+.p5 .cast{bottom:118px;z-index:3}.p5 .who span{font-size:11px}

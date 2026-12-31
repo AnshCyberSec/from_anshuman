@@ -1,0 +1,7 @@
+# Her photo and the meme stay private
+my-portrait.js
+assets/cat.*
+dist/
+*.jpg
+*.jpeg
+*.png
